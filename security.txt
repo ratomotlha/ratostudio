@@ -1,0 +1,6 @@
+# Found a security problem on this website? Please tell us. Thank you.
+Contact: mailto:admin@ratostudio.co.za
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.ratostudio.co.za/.well-known/security.txt
+Canonical: https://www.ratostudio.co.za/security.txt
